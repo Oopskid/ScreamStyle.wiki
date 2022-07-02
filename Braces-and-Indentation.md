@@ -27,5 +27,5 @@ Implicitly inline code (e.g. struct construction and lambda functions) can follo
 obj.do([=](){
    //Stuff goes here, remember indentation
    a = b;
-});
+}); //Bracket snaps to the brace
 ```
