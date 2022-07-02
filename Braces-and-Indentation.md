@@ -37,3 +37,4 @@ obj.do([=](){
    else { d = a; }
 }); //Bracket snaps to the brace
 ```
+* _Implicitly inline code can be packed if self contained and fully scrutinised, to conserve space_
