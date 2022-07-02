@@ -27,5 +27,13 @@ Implicitly inline code (e.g. struct construction and lambda functions) can follo
 obj.do([=](){
    //Stuff goes here, remember indentation
    a = b;
+   c = d;
+   
+   //Normal rules now apply
+   if(a)
+   {
+      b = d ? c : d;
+   }
+   else { d = a; }
 }); //Bracket snaps to the brace
 ```
