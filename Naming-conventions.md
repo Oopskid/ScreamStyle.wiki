@@ -3,3 +3,5 @@ All classes and scoping entities (e.g. structs) should be named in UpperCamelCas
   * _e.g. MathFormulas should be Math::Formulas_
 
 All functions and variables should be named in lowerCamelCase
+* _Parameters should never be named the same as members_
+  * _Consider using prefixes like "new" and "other"_
