@@ -38,3 +38,5 @@ obj.do([=](){
 }); //Bracket snaps to the brace
 ```
 * _Implicitly inline code can be packed if self contained and fully scrutinised, to conserve space_
+
+Groups of code should be separated by a single line and a line comment where required. Where variables are created within the group, it should be scoped - following typical indentation rules.
